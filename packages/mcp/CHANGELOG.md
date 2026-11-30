@@ -1,5 +1,12 @@
 # @heyclaude/mcp Changelog
 
+## [0.14.10](https://github.com/JSONbored/awesome-claude/compare/mcp-v0.14.9...mcp-v0.14.10) (2026-11-30)
+
+
+### Performance
+
+* **web:** keep the search index and each entry's prepared search text between queries ([#5914](https://github.com/JSONbored/awesome-claude/issues/5914)) ([2646cc4](https://github.com/JSONbored/awesome-claude/commit/2646cc459a3c6bacfb559e781dd700ada3d6da41))
+
 ## [0.14.9](https://github.com/JSONbored/awesome-claude/compare/mcp-v0.14.8...mcp-v0.14.9) (2026-07-30)
 
 
